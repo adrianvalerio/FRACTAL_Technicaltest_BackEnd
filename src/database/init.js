@@ -7,11 +7,10 @@ async function initializeDatabase() {
     let connection
 
     try {
-        // Connect without database first
         connection = await mysql.createConnection({
-            host: process.env.DB_HOST || "localhost",
-            user: process.env.DB_USER || "root",
-            password: process.env.DB_PASSWORD || "Madagascar12$",
+            host: process.env.DB_HOST,
+            user: process.env.DB_USER,
+            password: process.env.DB_PASSWORD,
         })
 
         // Create database if it doesn't exist
